@@ -85,7 +85,7 @@ The three indicators are **T** (tilt), **M** (wet soil) and **V** (recent vibrat
 flowchart TD
     START([Every update]) --> F{"Both IMUs connected<br/>and calibrated?"}
     F -- No --> SF["🔴 SENSOR FAULT"]
-    F -- Yes --> R{"Research mode and<br/>< 60 min of history?"}
+    F -- Yes --> R{"Research mode and<br/>under 60 min of history?"}
     R -- Yes --> BL["⚪ COLLECTING BASELINE"]
     R -- No --> H{"High tilt flag?"}
     H -- Yes --> HA["🔴 HIGH ALERT"]
